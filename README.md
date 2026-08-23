@@ -17,8 +17,9 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 
 
-## Para ver la imagen de la App que se clonó esta en la carpeta clonacion
+## App Clonada
 ![alt text](clon.jpeg)
 
+## App Creada funcionando!
+[alt text](image-1.png)
 
-![Clonacion](./clonacion/clon.png)
