@@ -20,6 +20,6 @@ samples, guidance on mobile development, and a full API reference.
 ## App Clonada
 ![alt text](clon.jpeg)
 
-## App Creada funcionando!
-[alt text](image-1.png)
+## App Creada funcionando
+![alt text](image-1.png)
 
